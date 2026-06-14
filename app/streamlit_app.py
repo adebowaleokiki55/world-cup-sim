@@ -9,7 +9,7 @@ from engine.ratings import build_ratings
 from engine.match import predict_match
 from engine.tournament import simulate_knockout
 
-st.title("🏆 World Cup Prediction Engine (Simple)")
+st.title("🏆 World Cup Prediction Engine ")
 
 
 results = load_data()
